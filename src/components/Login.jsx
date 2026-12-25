@@ -46,10 +46,6 @@ function Login({
               Login
             </button>
           </form>
-          <div className="block text-white mt-10 justify-center">
-            <p className="font-semibold">{`Your email is :  ${emailInput}`}</p>
-            <p className="font-semibold">{`Your Password is :  ${passwordInput}`}</p>
-          </div>
         </div>
       </div>
     </>
