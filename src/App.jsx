@@ -4,6 +4,18 @@ import Response from "./components/Response";
 
 import "./App.css";
 
+const STORAGE_KEY = "UserLogin";
+
+function saveUserLogin(entry) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const entries = Array.isArray(saved) ? saved : [];
+    localStorage.setItem(STORAGE_KEY, JSON.stringify([...entries, entry]));
+  } catch (error) {
+    console.error("Could not save UserLogin", error);
+  }
+}
+
 function App() {
   const [emailInput, setEmailInput] = useState("");
   const [passwordInput, setPasswordInput] = useState("");
@@ -23,6 +35,9 @@ function App() {
   }
   function handleSubmit(event) {
     event.preventDefault();
+    if (username && emailInput) {
+      saveUserLogin({ username, email: emailInput, password: passwordInput });
+    }
     setSubmittedUsername(username);
     setSubmittedEmail(emailInput);
     setEmailInput("");
