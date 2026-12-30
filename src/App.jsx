@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Login from "./components/Login";
 import Response from "./components/Response";
+import Card from "./components/Card";
 
 import "./App.css";
 
