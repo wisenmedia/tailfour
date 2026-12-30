@@ -10,11 +10,11 @@ function Login({
   return (
     <>
       <div className="bg-gray-800 flex flex-col items-center min-h-screen">
-        <h1 className="text-white text-center font-bold text-4xl max-w-full">
+        <h1 className="text-white text-center font-bold text-4xl   max-w-full">
           {" "}
-          Hello Tailwind CSS world
+          Hellow Tailwind CSS world
         </h1>
-        <div className="bg-gray-700 rounded-lg p-8 shadow-2xl max-w-sm w-full my-auto">
+        <div className="bg-gray-700 rounded-lg p-8 shawdow-2xl max-w-sm w-full my-auto">
           <h2 className="text-center text-3xl mb-6 font-semibold text-white">
             Login
           </h2>
